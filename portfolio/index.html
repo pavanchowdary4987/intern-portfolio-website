@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>T Lakshmi Pavan — CS Student & Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Outfit:wght@300;400;500&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+<div class="cursor-trail" id="trail"></div>
+
+<nav id="nav">
+  <div class="nav-inner">
+    <a href="#" class="nav-brand">TLP<span class="dot">.</span></a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#certifications">Certifications</a></li>
+      <li><a href="#contact" class="nav-cta">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <ul>
+    <li><a href="#about" class="mob-link">About</a></li>
+    <li><a href="#skills" class="mob-link">Skills</a></li>
+    <li><a href="#projects" class="mob-link">Projects</a></li>
+    <li><a href="#certifications" class="mob-link">Certifications</a></li>
+    <li><a href="#contact" class="mob-link">Contact</a></li>
+  </ul>
+</div>
+
+<section class="hero" id="home">
+  <div class="hero-bg">
+    <div class="grid-overlay"></div>
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+  </div>
+  <div class="hero-content">
+    <div class="hero-badge reveal">
+      <span class="badge-dot"></span>
+      B.Tech CS Student · Gitam University
+    </div>
+    <h1 class="hero-title reveal">
+      <span class="line">T Lakshmi</span>
+      <span class="line accent">Pavan</span>
+    </h1>
+    <p class="hero-sub reveal">
+      Aspiring web Developer passionate about building real-world
+      applications — from web systems to cloud-ready solutions.
+    </p>
+    <div class="hero-actions reveal">
+      <a href="#projects" class="btn-primary">
+        <span>View Projects</span>
+        <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3 9H15M15 9L10 4M15 9L10 14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <a href="#contact" class="btn-outline">Get in Touch</a>
+    </div>
+    <div class="hero-stats reveal">
+      <div class="stat">
+        <span class="stat-n">6.8</span>
+        <span class="stat-l">CGPA</span>
+      </div>
+      <div class="stat-div"></div>
+      <div class="stat">
+        <span class="stat-n">2</span>
+        <span class="stat-l">Projects</span>
+      </div>
+      <div class="stat-div"></div>
+      <div class="stat">
+        <span class="stat-n">3</span>
+        <span class="stat-l">Certifications</span>
+      </div>
+    </div>
+  </div>
+  <div class="hero-visual reveal">
+    <div class="terminal">
+      <div class="term-bar">
+        <span class="term-dot r"></span>
+        <span class="term-dot y"></span>
+        <span class="term-dot g"></span>
+        <span class="term-title">pavan@dev ~</span>
+      </div>
+      <div class="term-body">
+        <p><span class="t-prompt">$</span> <span class="t-cmd">whoami</span></p>
+        <p class="t-out">T Lakshmi Pavan</p>
+        <p><span class="t-prompt">$</span> <span class="t-cmd">cat skills.txt</span></p>
+        <p class="t-out">Python · C · HTML · CSS</p>
+        <p class="t-out">Full Stack · AWS · Git</p>
+        <p><span class="t-prompt">$</span> <span class="t-cmd">echo $STATUS</span></p>
+        <p class="t-out t-green">Open to opportunities ✓</p>
+        <p><span class="t-prompt">$</span> <span class="t-cursor">█</span></p>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-cue">
+    <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+    <span>Scroll</span>
+  </div>
+</section>
+
+
+<section id="about" class="section">
+  <div class="container">
+    <div class="section-label reveal">01 — About Me</div>
+    <div class="about-grid">
+      <div class="about-left reveal">
+        <h2 class="section-title">Motivated.<br>Curious.<br><span class="accent">Building.</span></h2>
+        <p class="about-text">
+          I'm a second-year B.Tech Computer Science Engineering student at Gitam University,
+          driven by a passion for programming and software development. I love turning ideas into
+          working applications and continuously expanding my technical toolkit.
+        </p>
+        <p class="about-text">
+          With hands-on experience in Python, web development, and cloud technologies,
+          I'm eager to contribute to real-world projects and grow through practical challenges.
+        </p>
+        <div class="about-contact-row">
+          <a href="tel:9347838576" class="contact-chip">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.8 19.79 19.79 0 01.01 1.18C0 .67.29.16.77.05A2 2 0 012.92.04h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L7.09 7.91a16 16 0 006 6l1.06-1.13a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0121 15z"/></svg>
+            9347838576
+          </a>
+          <a href="mailto:pavanchowdary2369@gmail.com" class="contact-chip">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 7l10 7 10-7"/></svg>
+            Gmail
+          </a>
+          <a href="https://www.linkedin.com/in/talluri-lakshmi-pavan-ab95443ab" target="_blank" class="contact-chip">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+            LinkedIn
+          </a>
+        </div>
+      </div>
+      <div class="about-right reveal" style="transition-delay:.15s">
+        <div class="edu-card-stack">
+          <div class="edu-card">
+            <div class="edu-icon">🎓</div>
+            <div class="edu-info">
+              <div class="edu-degree">B.Tech — Computer Science Engineering</div>
+              <div class="edu-school">Gitam University</div>
+              <div class="edu-year">2023 – 2027 · CGPA 6.8/10</div>
+            </div>
+          </div>
+          <div class="edu-card">
+            <div class="edu-icon">📐</div>
+            <div class="edu-info">
+              <div class="edu-degree">Intermediate (MPC)</div>
+              <div class="edu-school">Sri Chaitanya College</div>
+              <div class="edu-year">2021 – 2023 · 81%</div>
+            </div>
+          </div>
+          <div class="edu-card">
+            <div class="edu-icon">📚</div>
+            <div class="edu-info">
+              <div class="edu-degree">SSC</div>
+              <div class="edu-school">Sasi Educational Institutions</div>
+              <div class="edu-year">2020 – 2021 · 595/600</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section id="skills" class="section section-dark">
+  <div class="container">
+    <div class="section-label light reveal">02 — Skills</div>
+    <h2 class="section-title light reveal" style="transition-delay:.1s">What I work<br>with<span class="accent">.</span></h2>
+    <div class="skills-categories reveal" style="transition-delay:.2s">
+      <div class="skill-cat">
+        <div class="cat-label">Programming</div>
+        <div class="skill-pills">
+          <span class="pill">Python</span>
+          <span class="pill">C</span>
+          <span class="pill">HTML</span>
+          <span class="pill">CSS</span>
+          <span class="pill">Full Stack</span>
+        </div>
+      </div>
+      <div class="skill-cat">
+        <div class="cat-label">Tools & Platforms</div>
+        <div class="skill-pills">
+          <span class="pill">Git</span>
+          <span class="pill">VS Code</span>
+          <span class="pill">Excel</span>
+          <span class="pill">AWS</span>
+        </div>
+      </div>
+      <div class="skill-cat">
+        <div class="cat-label">Soft Skills</div>
+        <div class="skill-pills">
+          <span class="pill soft">Communication</span>
+          <span class="pill soft">Problem Solving</span>
+        </div>
+      </div>
+    </div>
+    <div class="skill-bars reveal" style="transition-delay:.3s">
+      <div class="sbar-item">
+        <div class="sbar-label"><span>Python</span><span class="sbar-pct">82%</span></div>
+        <div class="sbar-track"><div class="sbar-fill" data-w="82"></div></div>
+      </div>
+      <div class="sbar-item">
+        <div class="sbar-label"><span>HTML &amp; CSS</span><span class="sbar-pct">80%</span></div>
+        <div class="sbar-track"><div class="sbar-fill" data-w="80"></div></div>
+      </div>
+      <div class="sbar-item">
+        <div class="sbar-label"><span>C Programming</span><span class="sbar-pct">70%</span></div>
+        <div class="sbar-track"><div class="sbar-fill" data-w="70"></div></div>
+      </div>
+      <div class="sbar-item">
+        <div class="sbar-label"><span>Git &amp; Version Control</span><span class="sbar-pct">68%</span></div>
+        <div class="sbar-track"><div class="sbar-fill" data-w="68"></div></div>
+      </div>
+      <div class="sbar-item">
+        <div class="sbar-label"><span>AWS Cloud</span><span class="sbar-pct">60%</span></div>
+        <div class="sbar-track"><div class="sbar-fill" data-w="60"></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section id="projects" class="section">
+  <div class="container">
+    <div class="section-label reveal">03 — Projects</div>
+    <h2 class="section-title reveal" style="transition-delay:.1s">Things I've<br><span class="accent">built.</span></h2>
+    <div class="projects-grid">
+
+      <div class="proj-card reveal" style="transition-delay:.2s">
+        <div class="proj-header">
+          <div class="proj-icon">🗂️</div>
+          <div class="proj-year">2025 – 2026</div>
+        </div>
+        <h3 class="proj-name">Student Management System</h3>
+        <p class="proj-desc">
+          A web-based application to manage student records including registration,
+          secure login, and persistent data storage. Features email integration (SaaS architecture).
+        </p>
+        <div class="proj-tech-row">
+          <span class="tech-tag">HTML</span>
+          <span class="tech-tag">CSS</span>
+          <span class="tech-tag">Python</span>
+        </div>
+        <div class="proj-footer">
+          <span class="proj-type">Web Application</span>
+          <a href="#" class="proj-link">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M4 12L12 4M12 4H6M12 4V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="proj-card reveal" style="transition-delay:.3s">
+        <div class="proj-header">
+          <div class="proj-icon">🌐</div>
+          <div class="proj-year">2024 – 2025</div>
+        </div>
+        <h3 class="proj-name">Portfolio Website</h3>
+        <p class="proj-desc">
+          A personal portfolio website designed to showcase skills, projects, and
+          contact information. Clean, responsive layout highlighting my technical profile.
+        </p>
+        <div class="proj-tech-row">
+          <span class="tech-tag">HTML</span>
+          <span class="tech-tag">CSS</span>
+        </div>
+        <div class="proj-footer">
+          <span class="proj-type">Frontend</span>
+          <a href="#" class="proj-link">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M4 12L12 4M12 4H6M12 4V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<section id="certifications" class="section section-tint">
+  <div class="container">
+    <div class="section-label reveal">04 — Certifications</div>
+    <h2 class="section-title reveal" style="transition-delay:.1s">Always<br><span class="accent">learning.</span></h2>
+    <div class="certs-grid">
+      <div class="cert-card reveal" style="transition-delay:.2s">
+        <div class="cert-badge">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></svg>
+        </div>
+        <div class="cert-info">
+          <div class="cert-name">Learning Full Stack Development</div>
+          <div class="cert-org">Infosys Springboard</div>
+          <div class="cert-date">March 2026</div>
+        </div>
+      </div>
+      <div class="cert-card reveal" style="transition-delay:.3s">
+        <div class="cert-badge aws">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 10h-1.26A8 8 0 109 20h9a5 5 0 000-10z"/></svg>
+        </div>
+        <div class="cert-info">
+          <div class="cert-name">AWS Certified Solutions Architect</div>
+          <div class="cert-org">Infosys · Associate Level</div>
+          <div class="cert-date">March 2026</div>
+        </div>
+      </div>
+      <div class="cert-card reveal" style="transition-delay:.4s">
+        <div class="cert-badge cyber">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </div>
+        <div class="cert-info">
+          <div class="cert-name">Cyber Job Simulation</div>
+          <div class="cert-org">Deloitte (Forage) · Cyber Security</div>
+          <div class="cert-date">January 2026</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section section-dark">
+  <div class="container">
+    <div class="section-label light reveal">05 — Contact</div>
+    <h2 class="section-title light reveal" style="transition-delay:.1s">Let's<br>connect<span class="accent">.</span></h2>
+    <p class="contact-sub reveal" style="transition-delay:.2s">
+      I'm open to internships, freelance projects, and collaborations. 
+      Feel free to reach out — I'd love to hear from you!
+    </p>
+    <div class="contact-cards reveal" style="transition-delay:.3s">
+      <a href="mailto:pavanchowdary2369@gmail.com" class="contact-card">
+        <div class="cc-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 7l10 7 10-7"/></svg>
+        </div>
+        <div class="cc-info">
+          <div class="cc-label">Email</div>
+          <div class="cc-val">pavanchowdary2369@gmail.com</div>
+        </div>
+        <svg class="cc-arrow" width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3 9H15M15 9L10 4M15 9L10 14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </a>
+      <a href="tel:9347838576" class="contact-card">
+        <div class="cc-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.8 19.79 19.79 0 01.01 1.18C0 .67.29.16.77.05A2 2 0 012.92.04h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L7.09 7.91a16 16 0 006 6l1.06-1.13a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0121 15z"/></svg>
+        </div>
+        <div class="cc-info">
+          <div class="cc-label">Phone</div>
+          <div class="cc-val">+91 93478 38576</div>
+        </div>
+        <svg class="cc-arrow" width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3 9H15M15 9L10 4M15 9L10 14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </a>
+      <a href="https://www.linkedin.com/in/talluri-lakshmi-pavan-ab95443ab" target="_blank" class="contact-card">
+        <div class="cc-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+        </div>
+        <div class="cc-info">
+          <div class="cc-label">LinkedIn</div>
+          <div class="cc-val">talluri-lakshmi-pavan</div>
+        </div>
+        <svg class="cc-arrow" width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3 9H15M15 9L10 4M15 9L10 14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <span class="footer-brand">TLP<span class="accent">.</span></span>
+    <span class="footer-copy">© 2025 T Lakshmi Pavan · Built with passion</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
